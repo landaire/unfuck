@@ -129,3 +129,7 @@ deobfuscated_file.write_all(deobfuscated_code.data.as_slice())?;
 ## greetz
 
 gabe_k, yrp, lpcvoid, folks from the WD disc, squif, ian, pie doom, saruhan
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT) at your option.
